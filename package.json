@@ -1,0 +1,51 @@
+{
+  "name": "ii-agent-harness",
+  "version": "0.1.0-beta",
+  "description": "Slack-driven AI agent sessions backed by persistent tmux workspaces",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "setup": "tsx src/setup.ts",
+    "cli": "tsx src/cli.ts",
+    "prove": "tsx src/prove.ts",
+    "supervisor": "tsx src/cli.ts supervisor-once",
+    "launchd": "tsx src/cli.ts launchd-print",
+    "host": "tsx src/cli.ts host",
+    "refresh": "bash scripts/refresh-clean.sh",
+    "reshare-canvases": "tsx src/reshareCanvases.ts",
+    "check": "tsc --noEmit",
+    "test": "node --max-old-space-size=8192 --import tsx --test --test-force-exit test/**/*.test.ts",
+    "test:browser": "playwright test browser-tests/hero-website.spec.ts"
+  },
+  "dependencies": {
+    "@slack/bolt": "^4.5.0",
+    "@slack/web-api": "^7.12.0",
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^24.6.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "keywords": [
+    "ai-agent",
+    "claude-code",
+    "codex",
+    "slack",
+    "tmux",
+    "agent-harness",
+    "developer-tools",
+    "session-management",
+    "automation"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/intelligent-iterations/ii-agent-harness.git"
+  },
+  "bugs": {
+    "url": "https://github.com/intelligent-iterations/ii-agent-harness/issues"
+  },
+  "homepage": "https://github.com/intelligent-iterations/ii-agent-harness#readme"
+}

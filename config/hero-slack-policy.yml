@@ -1,0 +1,3 @@
+# Minimum interval between Slack progress updates from Codex side-channel events.
+# Final replies are not throttled. Each continue iteration still starts a new Slack message.
+progress_update_min_interval_ms: 20000
